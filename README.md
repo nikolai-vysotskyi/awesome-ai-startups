@@ -2022,6 +2022,7 @@ The goal: make useful indie AI products easier to find, share, and support.
 - [Busabase](https://busabase.com) - Different agents.
 - [ReadGZH](https://readgzh.site) - An AI-ready reader and API gateway that turns WeChat Official Account articles into clean, citeable Markdown.
 - [LLM Price Watch](https://llmpricewatch.com) - Free API and calculator for live LLM pricing, with an AI-driven recommendation endpoint for picking the right model by use case.
+- [AssetFeed](https://assetfeed.com) - Embedding, reranking, OCR and AI text detection models behind one API key, plus market data over remote MCP.
 
 ## 💬 Chatbots & Conversational
 
